@@ -1,0 +1,67 @@
+SISTEMA DE GESTIÓN PARA CUERPOS Y FUERZAS DE SEGURIDAD DEL ESTADO
+
+--------------------------------------------------------------
+MANUAL DE INSTALACIÓN Y USO (PARA PRINCIPIANTES)
+--------------------------------------------------------------
+
+REQUISITOS PREVIOS:
+- Tener Python instalado (ya lo tienes, ¡bien hecho!)
+- Tener todos los archivos de este sistema copiados en una sola carpeta (por ejemplo: Seguridad-Estado)
+
+--------------------------------------------------------------
+PRIMERA VEZ: CONFIGURACIÓN
+--------------------------------------------------------------
+
+1. Abre la carpeta donde tienes los archivos del sistema (por ejemplo, Seguridad-Estado).
+
+2. Haz doble clic en el archivo llamado: instalar_dependencias.bat
+   - Esto instalará automáticamente todo lo necesario.
+   - Espera a que se abra y cierre la ventana negra. ¡Listo!
+
+--------------------------------------------------------------
+CÓMO ARRANCAR EL SISTEMA
+--------------------------------------------------------------
+
+1. Abre la carpeta del sistema.
+
+2. Haz doble clic en el archivo: iniciar_sistema.bat
+   - Aparecerá una ventana negra (no la cierres).
+   - Verás un mensaje: "El sistema está funcionando en http://127.0.0.1:5000"
+
+3. Abre tu navegador (Chrome, Edge, Firefox, etc.)
+
+4. Escribe en la barra de direcciones:
+   http://127.0.0.1:5000
+
+5. ¡Ya puedes usar el sistema!
+
+--------------------------------------------------------------
+USUARIOS INICIALES (PRIMER ACCESO)
+--------------------------------------------------------------
+
+- Usuario jefe (admin):
+  Usuario: admin
+  Contraseña: admin123
+
+- Puedes crear más usuarios desde el menú de administración.
+
+--------------------------------------------------------------
+¿CÓMO PARAR EL SISTEMA?
+--------------------------------------------------------------
+
+Cierra la ventana negra (del paso 2 de "Arrancar el sistema").
+El sistema se parará y nadie podrá acceder.
+
+--------------------------------------------------------------
+NOTAS Y AYUDA
+
+- Si sale algún error, revisa que tengas todos los archivos en la misma carpeta.
+- Si tienes dudas, consulta este manual o pide ayuda a alguien con conocimientos básicos de informática.
+- Para subir a GitHub, puedes pedir ayuda extra (te lo explicamos al final).
+
+--------------------------------------------------------------
+¡MUY IMPORTANTE!
+
+- No borres ni cambies los archivos si no sabes lo que haces.
+- Haz copia de seguridad de la carpeta antes de hacer cambios importantes.
+--------------------------------------------------------------
